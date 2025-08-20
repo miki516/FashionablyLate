@@ -1,0 +1,66 @@
+h2 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 972px;
+    margin: 50px auto;
+}
+
+/* 確認テーブル */
+.confirm-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid var(--border-subtle, #E0DFDE);
+    overflow: hidden;
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+
+.confirm-table__th,
+.confirm-table__td {
+    padding: 14px 30px;
+    border-bottom: 1px solid var(--border-subtle, #E0DFDE);
+}
+
+.confirm-table__th {
+    width: 250px;
+    background: #BAA899;
+    text-align: left;
+    color: white;
+    font-weight: 400;
+}
+
+.confirm-table tr:last-child .confirm-table__th,
+.confirm-table tr:last-child .confirm-table__td {
+    border-bottom: none;
+}
+
+/* ボタン */
+.confirm-actions {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.submit-button {
+    background-color: var(--color-confirm);
+    color: white;
+    border: none;
+    padding: 10px 40px 6px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.button--ghost {
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    text-decoration: underline;
+    font-size: 20px;
+}

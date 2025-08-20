@@ -1,0 +1,97 @@
+:root {
+    --font-family: 'Inika', 'Noto Sans JP', serif;
+
+    /* 基本文字色、タイトル色 */
+    --color-primary: #8B7969;
+    /* contactのsubmitボタンの色 */
+    --color-confirm: #82756A;
+    /* テーブルの枠線 */
+    --border-subtle: #E0DFDE;
+    /* Authの背景 */
+    --auth-bg: #F1ECE7;
+    /* フォームの色 */
+    --field-bg: #F4F4F4;
+    /* プレイスホルダー */
+    --placeholder: #BEB1A6;
+    /* 必須 */
+    --required: #FF9494;
+
+}
+
+/* 見出しの余白と太字をリセット */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    font-weight: inherit;
+}
+
+/* ===== Block: site（ページ全体の外枠） ===== */
+.site {
+    font-family: var(--font-family);
+    color: var(--color-primary);
+    margin: 0;
+    min-height: 100dvh;
+}
+
+/* フォーム要素に継承させる */
+input,
+textarea,
+select,
+button,
+label {
+    font: inherit;
+    font-family: inherit;
+}
+
+.site-header {
+    display: flex;
+    position: relative;
+    align-items: center;
+    padding: 10px 90px;
+    height: 99px;
+    border-bottom: 1px solid var(--border-subtle);
+    background-color: white;
+    margin: 0;
+}
+
+.site-header h1 {
+    margin: 0;
+}
+
+.site-header__logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--color-primary);
+}
+
+.site-header__actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.site-header__logout-form {
+    margin: 0;
+}
+
+.site-main {
+    background-color: var(--color-surface);
+    padding: 50px;
+
+}
+
+/* Chromeのオートフィル対策（黄色を上書き） */
+.form__input--text input:-webkit-autofill,
+.form__input--text input:-webkit-autofill:hover,
+.form__input--text input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px var(--field-bg, #FBFBFB) inset;
+    -webkit-text-fill-color: inherit;
+}

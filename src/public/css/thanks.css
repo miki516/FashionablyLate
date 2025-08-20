@@ -1,0 +1,50 @@
+.site-main {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: calc(100vh - 100px);
+    margin: 0;
+}
+
+.thanks-content {
+    display: grid;
+    gap: 40px;
+}
+
+.thanks-wrapper {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.thanks-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 18vw;
+    line-height: 0%;
+    color: rgba(139, 121, 105, 0.05);
+    white-space: nowrap;
+    z-index: 0;
+}
+
+.thanks-wrapper h2 {
+    font-weight: bold;
+}
+
+.thanks-button {
+    position: relative;
+    z-index: 1;
+    top: 10px
+}
+
+.home-button {
+    background-color: var(--color-confirm);
+    color: white;
+    border: none;
+    padding: 10px 40px;
+    cursor: pointer;
+    font-size: 20px;
+    text-decoration: none;
+}
