@@ -1,0 +1,10 @@
+# Laravel
+/vendor
+/node_modules
+.env
+
+# Docker MySQL データ
+docker/mysql/data/
+
+# その他
+*.log
